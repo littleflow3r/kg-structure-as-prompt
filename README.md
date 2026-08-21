@@ -1,7 +1,7 @@
 # Supplementary Materials: 
 ### KG Structure as Prompt: Improving Small Language Models Capabilities for Knowledge-based Causal Discovery  (ISWC 2024)
 
-Including the [datasets](datasets/), [codes](src/), and an [appendix](other-materials/Appendix.pdf) containing the hyperparameters settings and other technical details. Part of the source code used for the experiments relies on proprietary libraries and therefore cannot be released.
+Including the [datasets](datasets/), [codes](src/), and an [appendix](other-materials/Appendix.pdf) containing the hyperparameters settings and other technical details. _Part of the source code used for the experiments relies on proprietary libraries and therefore cannot be released._
 
 #### Requirements
 ```pip install -r requirements.txt```
